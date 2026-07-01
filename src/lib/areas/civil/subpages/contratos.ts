@@ -314,7 +314,7 @@ export const contratos: CivilSubpageConfig = {
       'Hola, necesito un abogado de contratos civiles en Copiapó. Mi situación es:',
     guarantees: [
       'Honorario fijo por escrito',
-      'Revisión en 48 horas hábiles',
+      'Revisión en 48 horas',
       'Notas cláusula por cláusula sin letra chica',
       'Confidencialidad absoluta',
     ],

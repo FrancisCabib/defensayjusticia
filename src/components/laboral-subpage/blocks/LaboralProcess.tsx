@@ -121,12 +121,6 @@ function StepItem({
         transition={{ duration: 0.4 }}
         className="flex-1 pb-14 md:pb-20"
       >
-        <div className="flex items-center gap-3 mb-2">
-          <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-accent-700">
-            {step.when}
-          </span>
-          <span className="h-px flex-1 bg-gradient-to-r from-accent-300/70 to-transparent" />
-        </div>
         <p className="text-lg md:text-xl font-semibold text-slate-900 leading-snug mb-3 max-w-2xl">
           {step.what}
         </p>

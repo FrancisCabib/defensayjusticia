@@ -195,7 +195,7 @@ export function AreaCTA({ area }: Props) {
 
               <h3 className="text-xl font-semibold mb-1">Cuéntanos tu caso</h3>
               <p className="text-sm text-slate-500 mb-6">
-                Te contactamos en menos de 24 horas hábiles.
+                Te contactamos en menos de 24 horas.
               </p>
 
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>

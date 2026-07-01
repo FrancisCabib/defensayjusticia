@@ -46,27 +46,23 @@ export function HeroSection() {
   return (
     <section
       ref={ref}
-      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-gradient-to-b from-cloud to-white overflow-hidden"
+      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-slate-900 overflow-hidden"
     >
-      {/* Decorative parallax blob */}
-      <motion.div
-        aria-hidden
+      {/* Team photo — hero background */}
+      <motion.img
+        src="/equipo/equipo-grupo.webp"
+        alt="Equipo de abogados de Defensa y Justicia en Copiapó, Región de Atacama"
         style={reduced ? undefined : { y: blobY, scale: blobScale }}
-        className="absolute top-20 right-0 w-[40rem] h-[40rem] bg-gold-100/60 rounded-full blur-3xl -z-0 translate-x-1/3 will-change-transform"
+        className="absolute inset-0 w-full h-full object-cover object-[50%_30%] will-change-transform"
       />
-      {/* Secondary subtle blob, drifts the other way */}
-      <motion.div
+      {/* Legibility overlays — dark on the copy side, lighter toward the team/form */}
+      <div
         aria-hidden
-        animate={
-          reduced
-            ? undefined
-            : {
-                x: [0, 30, -10, 0],
-                y: [0, -20, 15, 0],
-              }
-        }
-        transition={{ duration: 22, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute bottom-0 left-0 w-[28rem] h-[28rem] bg-slate-200/40 rounded-full blur-3xl -z-0 -translate-x-1/2"
+        className="absolute inset-0 bg-gradient-to-br from-slate-950/92 via-slate-900/72 to-slate-900/45"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"
       />
 
       <div className="container-main relative z-10">
@@ -89,22 +85,22 @@ export function HeroSection() {
               Atención inmediata · Copiapó, Atacama
             </motion.div>
 
-            <h1 className="font-display text-[2rem] sm:text-[2.5rem] md:text-[3.25rem] lg:text-[3.75rem] leading-[1.05] tracking-[-0.025em] font-semibold text-slate-900">
+            <h1 className="font-display text-[2rem] sm:text-[2.5rem] md:text-[3.25rem] lg:text-[3.75rem] leading-[1.05] tracking-[-0.025em] font-semibold text-white">
               <SplitText
                 immediate
                 delay={0.15}
                 stagger={0.05}
                 duration={0.75}
               >
-                Abogados en Copiapó con más de
+                Abogados especializados en
               </SplitText>{' '}
               <motion.span
                 initial={reduced ? false : { opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.85, ease: [0.22, 1, 0.36, 1] }}
-                className="accent-italic text-gold-600 font-normal inline-block relative"
+                className="accent-italic text-gold-300 font-normal inline-block relative"
               >
-                1.000 casos resueltos
+                Copiapó
                 <motion.span
                   aria-hidden
                   initial={{ scaleX: 0 }}
@@ -113,9 +109,9 @@ export function HeroSection() {
                   style={{ originX: 0 }}
                   className="absolute left-0 right-0 -bottom-1 h-[3px] bg-gold-500/60 rounded-full"
                 />
-              </motion.span>{' '}
+              </motion.span>
               <SplitText immediate delay={0.95} stagger={0.04} duration={0.75}>
-                en la Región de Atacama
+                , Región de Atacama
               </SplitText>
             </h1>
 
@@ -123,7 +119,7 @@ export function HeroSection() {
               initial={reduced ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 1.25, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-6 text-lg text-slate-600 leading-relaxed max-w-xl"
+              className="mt-6 text-lg text-slate-200 leading-relaxed max-w-xl"
             >
               Derecho Laboral, Penal, Tributario, Civil y de Familia ante los tribunales de Copiapó y Atacama.
               Te explicamos qué hacer, cuánto demora y cuánto cuesta antes de que tomes cualquier decisión.
@@ -186,10 +182,10 @@ export function HeroSection() {
                       transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
                     },
                   }}
-                  className="flex items-center gap-2.5 text-sm text-slate-700"
+                  className="flex items-center gap-2.5 text-sm text-slate-100"
                 >
                   <DrawCheck
-                    className="w-4 h-4 text-gold-600 flex-none"
+                    className="w-4 h-4 text-gold-300 flex-none"
                     delay={1.75 + i * 0.1}
                     duration={0.5}
                   />
@@ -407,7 +403,7 @@ export function HeroSection() {
                   >
                     <Star className="w-3.5 h-3.5 fill-gold-500 text-gold-500" />
                   </motion.span>
-                  4.9 · 230+ reseñas
+                  Reseñas verificadas en Google
                 </span>
                 <span>Datos protegidos</span>
               </motion.div>

@@ -20,7 +20,7 @@ export const civilArea: AreaConfig = {
   meta: {
     title: 'Abogado Civil en Copiapó | Defensa y Justicia',
     description:
-      'Derecho civil en Copiapó: herencias, juicios de arriendo, juicios ejecutivos, contratos, responsabilidad civil y recursos administrativos. Honorarios fijos.',
+      'Derecho civil en Copiapó: herencias, juicios de arriendo, juicios ejecutivos, contratos, responsabilidad civil y recursos administrativos. Honorarios claros y plazos definidos.',
   },
 
   hero: {
@@ -29,8 +29,8 @@ export const civilArea: AreaConfig = {
     titleAccent: 'claras',
     titleEnd: 'en Atacama',
     valueProp:
-      '¿Tienes una herencia que tramitar, un arriendo que recuperar, una deuda que cobrar o una multa administrativa que impugnar? Representamos ante los Juzgados Civiles de Copiapó con honorarios cerrados y plazos definidos por escrito.',
-    statChip: 'Honorarios fijos pactados',
+      '¿Tienes una herencia que tramitar, un arriendo que recuperar, una deuda que cobrar o una multa administrativa que impugnar? Representamos ante los distintos Juzgados Civiles con honorarios claros y plazos definidos.',
+    statChip: 'Honorarios claros',
     contactHint: 'Primer diagnóstico sin compromiso',
   },
 
@@ -40,7 +40,7 @@ export const civilArea: AreaConfig = {
     titleAccent: 'que resolvemos',
     titleEnd: 'para ti',
     intro:
-      'Cada conflicto civil tiene un procedimiento distinto. Estos son los seis tipos de casos que llevamos cada semana ante los Juzgados Civiles de Atacama, el Registro Civil y la Contraloría Regional.',
+      'Cada conflicto civil tiene un procedimiento distinto. Estos son los seis tipos de casos que llevamos cada semana ante los Juzgados Civiles de Atacama, el Registro Civil y la Contraloría.',
     items: [
       {
         slug: 'herencias-y-posesion-efectiva',
@@ -96,7 +96,7 @@ export const civilArea: AreaConfig = {
   why: {
     eyebrow: 'Por qué con nosotros',
     title: 'Civil sin sorpresas:',
-    titleAccent: 'precio claro',
+    titleAccent: 'claridad',
     titleEnd: 'antes de empezar',
     intro:
       'La mayoría de los conflictos civiles tienen procedimientos predecibles. Lo justo es que tu abogado te diga cuánto, cuándo y qué etapas — por escrito y antes de empezar.',
@@ -121,10 +121,9 @@ export const civilArea: AreaConfig = {
       },
     ],
     metrics: [
-      { num: '+1.000', label: 'Casos totales resueltos' },
-      { num: '60%', label: 'Acuerdos extrajudiciales' },
+      { num: '10+', label: 'Casos civiles resueltos' },
       { num: '20+', label: 'Años de experiencia' },
-      { num: 'Fijos', label: 'Honorarios por trámite' },
+      { num: 'Claros', label: 'Honorarios por trámite' },
     ],
   },
 
@@ -133,7 +132,7 @@ export const civilArea: AreaConfig = {
     title: 'El abogado que llevará',
     titleAccent: 'tu asunto civil',
     intro:
-      'Equipo con experiencia ante el Juzgado Civil de Copiapó, el Registro Civil de Atacama, el Conservador de Bienes Raíces y la Contraloría Regional.',
+      'Equipo con experiencia ante el Juzgado Civil de Copiapó, el Registro Civil de Atacama, el Conservador de Bienes Raíces y la Contraloría.',
     members: [
       {
         name: 'Jorge Véliz Muñoz',

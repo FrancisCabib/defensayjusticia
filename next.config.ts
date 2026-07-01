@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const wpBaseUrl = process.env.NEXT_PUBLIC_WP_BASE_URL;
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   turbopack: {
     root: process.cwd(),
   },

@@ -120,12 +120,31 @@ const familiarChildren: NavChild[] = [
   },
 ];
 
+/** Subpáginas del área Civil — orden del menú del sitio. */
+const civilChildren: NavChild[] = [
+  {
+    name: 'Herencias y posesión efectiva',
+    href: '/derecho-civil/herencias-y-posesion-efectiva/',
+  },
+  { name: 'Juicios de arriendo', href: '/derecho-civil/juicios-de-arriendo/' },
+  {
+    name: 'Juicios ejecutivos (cobranza)',
+    href: '/derecho-civil/juicios-ejecutivos/',
+  },
+  { name: 'Contratos civiles', href: '/derecho-civil/contratos/' },
+  { name: 'Responsabilidad civil', href: '/derecho-civil/responsabilidad-civil/' },
+  {
+    name: 'Recursos administrativos',
+    href: '/derecho-civil/recursos-administrativos-y-reclamaciones/',
+  },
+];
+
 const areas: NavArea[] = [
   { name: 'Laboral', href: '/derecho-laboral/', children: laboralChildren },
   { name: 'Penal', href: '/derecho-penal/', children: penalChildren },
   { name: 'Tributario', href: '/derecho-tributario/', children: tributarioChildren },
   { name: 'Familia', href: '/derecho-familiar/', children: familiarChildren },
-  { name: 'Civil', href: '/derecho-civil/' },
+  { name: 'Civil', href: '/derecho-civil/', children: civilChildren },
 ];
 
 export function Header() {

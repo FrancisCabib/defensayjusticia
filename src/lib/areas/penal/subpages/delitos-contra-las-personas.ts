@@ -31,7 +31,7 @@ export const delitosContraLasPersonas: PenalSubpageConfig = {
   meta: {
     title: 'Lesiones, Amenazas y Homicidio en Copiapó | D&J',
     description:
-      'Defensa penal en delitos contra las personas en Copiapó: lesiones, amenazas, riñas, homicidio y violencia intrafamiliar. Atención 24/7 por WhatsApp.',
+      'Defensa penal en delitos contra las personas en Copiapó: lesiones, amenazas, riñas, homicidio y violencia intrafamiliar. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -40,7 +40,7 @@ export const delitosContraLasPersonas: PenalSubpageConfig = {
     titleAccent: 'delitos contra las personas',
     titleEnd: 'en Copiapó',
     subhead:
-      'Lesiones, amenazas, riñas, violencia intrafamiliar u homicidio: estos delitos avanzan rápido y la prueba —certificados médicos, testigos, peritajes— se define en las primeras horas. Te defendemos si te imputan un delito y te representamos como querellante si fuiste víctima.\n\nAtendemos detenciones 24/7. Si hay una medida cautelar o una orden de alejamiento de por medio, escríbenos cuanto antes.',
+      'Lesiones, amenazas, riñas, violencia intrafamiliar u homicidio: estos delitos avanzan rápido y la prueba —certificados médicos, testigos, peritajes— se define en las primeras horas. Te defendemos si te imputan un delito y te representamos como querellante si fuiste víctima.\n\nAtendemos detenciones por WhatsApp. Si hay una medida cautelar o una orden de alejamiento de por medio, escríbenos cuanto antes.',
     trustChips: [
       'Juzgado de Garantía Copiapó',
       'Defensa y querella',
@@ -348,11 +348,11 @@ export const delitosContraLasPersonas: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · 100% reservado',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito asesoría por un delito contra las personas en Copiapó.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/defensa-activa',

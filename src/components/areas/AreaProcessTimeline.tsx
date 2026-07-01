@@ -117,9 +117,6 @@ function StepItem({ step, index, state, reduced }: StepItemProps) {
         transition={{ duration: 0.4 }}
         className="flex-1 pb-12 md:pb-16"
       >
-        <div className="text-xs font-semibold uppercase tracking-wider text-accent-600 mb-2">
-          {step.when}
-        </div>
         <h3 className="text-lg md:text-xl font-semibold text-slate-900 leading-snug mb-2">
           {step.title}
         </h3>

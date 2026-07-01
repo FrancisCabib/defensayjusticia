@@ -29,9 +29,9 @@ export const controlDeDetencion: PenalSubpageConfig = {
   },
 
   meta: {
-    title: 'Control de Detención en Copiapó 24/7 | Defensa y Justicia',
+    title: 'Control de Detención en Copiapó | Defensa y Justicia',
     description:
-      'Control de detención en Copiapó: la audiencia de las primeras 24 horas define tu caso. Llegamos en menos de 2 horas. Atención 24/7 por WhatsApp.',
+      'Control de detención en Copiapó: la audiencia de las primeras 24 horas define tu caso. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -43,7 +43,7 @@ export const controlDeDetencion: PenalSubpageConfig = {
       'Cuando Carabineros o la PDI detienen a una persona, la ley obliga a presentarla ante el Juzgado de Garantía dentro de 24 horas. Esa audiencia —el control de detención— decide si queda en libertad, con medidas cautelares o en prisión preventiva. Llegar con defensor cambia el resultado.\n\nTenemos turno por WhatsApp a cualquier hora. Si detuvieron a un familiar, escríbenos ahora: cada minuto cuenta.',
     trustChips: [
       'Llegada en menos de 2 h',
-      'Atención 24/7 detenciones',
+      'Turno para detenciones',
       'Juzgado de Garantía Copiapó',
     ],
     waMessage:
@@ -289,7 +289,7 @@ export const controlDeDetencion: PenalSubpageConfig = {
       },
       {
         q: 'Detuvieron a un familiar de noche, ¿qué hago ahora?',
-        a: 'Escríbenos por WhatsApp de inmediato: atendemos detenciones 24/7. No dejes que firme ninguna declaración sin abogado presente. Anota el nombre de la unidad policial, la hora de la detención y, si lo conoces, el fiscal a cargo. Con esos datos coordinamos la comparecencia al control de detención de las próximas 24 horas.',
+        a: 'Escríbenos por WhatsApp de inmediato: atendemos detenciones urgentes. No dejes que firme ninguna declaración sin abogado presente. Anota el nombre de la unidad policial, la hora de la detención y, si lo conoces, el fiscal a cargo. Con esos datos coordinamos la comparecencia al control de detención de las próximas 24 horas.',
       },
       {
         q: '¿Sirve un abogado particular si igual está la Defensoría Penal Pública?',
@@ -305,11 +305,11 @@ export const controlDeDetencion: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Detuvieron a alguien · llámanos ahora',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. El control de detención ocurre dentro de 24 horas: cada hora que pasa cuenta.',
+      'Atención por WhatsApp para detenciones. El control de detención ocurre dentro de 24 horas: cada hora que pasa cuenta.',
     waMessage:
       'URGENTE. Necesito abogado para un control de detención en Copiapó. La situación es:',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes escribirnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/defensa-activa',

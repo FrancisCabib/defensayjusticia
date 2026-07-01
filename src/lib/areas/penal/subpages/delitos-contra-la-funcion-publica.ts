@@ -13,7 +13,7 @@ import type { PenalSubpageConfig } from './types';
  * Subpágina penal · Delitos contra la función pública.
  *
  * Reemplaza /delitos-contra-la-funcion-publica/ del WP. Tono sobrio y reservado:
- * estos casos se planifican, no se resuelven con urgencia 24/7.
+ * estos casos se planifican, no se resuelven con la urgencia de una detención.
  * subpageType: specific-crime. Inputs del cliente marcados con [REEMPLAZAR: ...].
  */
 export const delitosContraLaFuncionPublica: PenalSubpageConfig = {

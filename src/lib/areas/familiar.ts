@@ -19,7 +19,7 @@ export const familiarArea: AreaConfig = {
   meta: {
     title: 'Abogado de Familia en Copiapó | Defensa y Justicia',
     description:
-      'Derecho de familia en Copiapó: pensión de alimentos, divorcio, cuidado personal, régimen de visitas, VIF y adopción. Audiencias en menos de 30 días.',
+      'Derecho de familia en Copiapó: pensión de alimentos, divorcio, cuidado personal, régimen de visitas, VIF y adopción. Trato cercano y reservado.',
   },
 
   hero: {
@@ -28,8 +28,8 @@ export const familiarArea: AreaConfig = {
     titleAccent: 'tu familia',
     titleEnd: 'sin perder tiempo',
     valueProp:
-      '¿Necesitas demandar pensión de alimentos, tramitar un divorcio o denunciar violencia intrafamiliar? Te acompañamos en cada audiencia del Tribunal de Familia de Copiapó con trato cercano y plazos cortos.',
-    statChip: 'Audiencias <30 días',
+      '¿Necesitas demandar pensión de alimentos, tramitar un divorcio o denunciar violencia intrafamiliar? Te acompañamos en cada audiencia del Tribunal de Familia de Copiapó con trato cercano y acompañamiento en cada etapa.',
+    statChip: 'Cercanía y confianza',
     contactHint: 'Reserva total · datos protegidos',
   },
 
@@ -45,7 +45,7 @@ export const familiarArea: AreaConfig = {
         slug: 'pension-de-alimentos',
         icon: HeartHandshake,
         title: 'Pensión de alimentos',
-        oneliner: 'Demanda, aumento, rebaja o cese. Tribunal en menos de 30 días.',
+        oneliner: 'Demanda, aumento, rebaja o cese de la pensión de alimentos.',
         href: '/derecho-familiar/pension-de-alimentos',
       },
       {
@@ -90,21 +90,21 @@ export const familiarArea: AreaConfig = {
     eyebrow: 'Por qué con nosotros',
     title: 'Familia con',
     titleAccent: 'cercanía',
-    titleEnd: 'y plazos cortos',
+    titleEnd: 'y confianza',
     intro:
-      'En familia, el tiempo es daño. Trabajamos para llegar a la primera audiencia antes de los 30 días y resolver con acuerdos siempre que sea posible.',
+      'En familia, el trato importa tanto como el resultado. Avanzamos con orden y resolvemos con acuerdos siempre que sea posible.',
     reasons: [
       {
         icon: Clock,
-        title: 'Audiencias rápidas',
+        title: 'Audiencias sin rechazos',
         body:
-          'Presentamos demandas con todos los anexos al primer intento para evitar rechazos. La primera audiencia se agenda en 25-35 días.',
+          'Presentamos las demandas con todos los anexos al primer intento para evitar rechazos y avanzar sin demoras innecesarias.',
       },
       {
         icon: HeartHandshake,
         title: 'Acuerdos cuando se puede',
         body:
-          'En 60% de los casos llegamos a transacciones antes del juicio: protege a los hijos, ahorra tiempo y baja el costo emocional.',
+          'En muchos casos llegamos a transacciones antes del juicio: protege a los hijos, ahorra tiempo y baja el costo emocional.',
       },
       {
         icon: Award,
@@ -114,10 +114,9 @@ export const familiarArea: AreaConfig = {
       },
     ],
     metrics: [
-      { num: '<30 días', label: 'Primera audiencia' },
-      { num: '60%', label: 'Acuerdos sin juicio' },
       { num: '24 h', label: 'Medidas de protección VIF' },
       { num: '100%', label: 'Confidencialidad' },
+      { num: 'Cercano', label: 'Trato en cada etapa' },
     ],
   },
 
@@ -157,7 +156,7 @@ export const familiarArea: AreaConfig = {
       },
       {
         q: 'Sufro violencia, ¿qué hago hoy?',
-        a: 'Si hay riesgo actual, denuncia en Carabineros o PDI (24/7) o directamente en el Tribunal de Familia. Solicitamos medidas de protección urgentes (salida del agresor, prohibición de acercamiento, retención del agresor) que se otorgan dentro de 24 horas.',
+        a: 'Si hay riesgo actual, denuncia en Carabineros o PDI (atención permanente) o directamente en el Tribunal de Familia. Solicitamos medidas de protección urgentes (salida del agresor, prohibición de acercamiento, retención del agresor) que se otorgan dentro de 24 horas.',
       },
       {
         q: '¿Quién se queda con los hijos en una separación?',
@@ -165,7 +164,7 @@ export const familiarArea: AreaConfig = {
       },
       {
         q: '¿Cobran por consultas iniciales de familia?',
-        a: 'La primera consulta tiene un costo cerrado que te comunicamos antes de agendar. En esa reunión te entregamos opinión jurídica completa y plan de acción con honorarios fijos por etapa. Si decides no contratarnos, igual te llevas claridad.',
+        a: 'La primera consulta tiene un costo cerrado que te comunicamos antes de agendar. En esa reunión te entregamos opinión jurídica completa y plan de acción con honorarios claros por etapa. Si decides no contratarnos, igual te llevas claridad.',
       },
     ],
   },

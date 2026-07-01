@@ -21,7 +21,7 @@ export const tributarioArea: AreaConfig = {
   meta: {
     title: 'Abogado Tributario en Copiapó | Defensa y Justicia',
     description:
-      'Defensa ante el SII en Copiapó: citaciones, liquidaciones, fiscalizaciones y prescripción tributaria. Hemos rebajado deudas tributarias hasta en 92%.',
+      'Defensa ante el SII en Copiapó: citaciones, liquidaciones, fiscalizaciones y prescripción tributaria. Hemos rebajado deudas tributarias hasta en 100%.',
   },
 
   hero: {
@@ -31,7 +31,7 @@ export const tributarioArea: AreaConfig = {
     titleEnd: 'y la Tesorería',
     valueProp:
       '¿Te llegó una citación del SII, una liquidación mal calculada o un giro impagable? Frenamos los recargos, revisamos la prescripción y armamos la defensa ante el Tribunal Tributario y Aduanero de Atacama.',
-    statChip: 'Rebajas hasta 92%',
+    statChip: 'Rebajas hasta 100%',
     contactHint: 'Diagnóstico tributario sin compromiso',
   },
 
@@ -97,8 +97,8 @@ export const tributarioArea: AreaConfig = {
 
   why: {
     eyebrow: 'Por qué con nosotros',
-    title: 'Conocemos al SII de',
-    titleAccent: 'Atacama',
+    title: 'Conocemos al',
+    titleAccent: 'SII',
     titleEnd: 'por dentro',
     intro:
       'Litigamos cada mes en el Tribunal Tributario y Aduanero de la Región. Sabemos cómo construye prueba el SII y cómo se desarma.',
@@ -123,8 +123,7 @@ export const tributarioArea: AreaConfig = {
       },
     ],
     metrics: [
-      { num: '92%', label: 'Rebaja máxima lograda' },
-      { num: '30 días', label: 'Plazo para responder citación' },
+      { num: '100%', label: 'Rebaja máxima lograda' },
       { num: '3 años', label: 'Prescripción ordinaria' },
       { num: '6 años', label: 'Prescripción extraordinaria' },
     ],

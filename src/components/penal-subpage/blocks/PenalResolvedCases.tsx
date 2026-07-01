@@ -67,10 +67,7 @@ export function PenalResolvedCases({ config }: Props) {
                 <BorderDraw radius={16} delay={0.3 + i * 0.06} duration={1.3} opacity={0.4} />
 
                 {/* Docket micro-header */}
-                <div className="flex items-center justify-between mb-4 relative z-10">
-                  <span className="inline-flex items-center px-2 py-0.5 bg-accent-50 text-accent-700 text-[10px] font-bold tabular-nums tracking-[0.18em] uppercase rounded-md border border-accent-100">
-                    {c.date}
-                  </span>
+                <div className="flex items-center justify-end mb-4 relative z-10">
                   <Award
                     aria-hidden
                     className="w-4 h-4 text-accent-300/60 group-hover/case:text-accent-500 transition-colors"

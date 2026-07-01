@@ -32,7 +32,7 @@ export const ley20000Drogas: PenalSubpageConfig = {
   meta: {
     title: 'Ley 20.000 (Drogas) en Copiapó | Defensa y Justicia',
     description:
-      'Defensa penal por Ley 20.000 en Copiapó: porte, consumo, microtráfico y tráfico de drogas. Impugnamos procedimientos irregulares. Atención 24/7 por WhatsApp.',
+      'Defensa penal por Ley 20.000 en Copiapó: porte, consumo, microtráfico y tráfico de drogas. Impugnamos procedimientos irregulares. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -41,10 +41,10 @@ export const ley20000Drogas: PenalSubpageConfig = {
     titleAccent: 'Ley 20.000',
     titleEnd: 'de drogas en Copiapó',
     subhead:
-      'Te detuvieron con droga, te controlaron en la calle o te formalizaron por microtráfico o tráfico. La calificación del delito —porte, microtráfico o tráfico— cambia la pena por años, y muchas causas se definen por cómo se hizo el procedimiento policial.\n\nAtendemos detenciones 24/7. No declares ni firmes nada sin abogado: en causas de droga, la primera versión pesa mucho.',
+      'Te detuvieron con droga, te controlaron en la calle o te formalizaron por microtráfico o tráfico. La calificación del delito —porte, microtráfico o tráfico— cambia la pena por años, y muchas causas se definen por cómo se hizo el procedimiento policial.\n\nAtendemos detenciones por WhatsApp. No declares ni firmes nada sin abogado: en causas de droga, la primera versión pesa mucho.',
     trustChips: [
       'Juzgado de Garantía Copiapó',
-      'Atención 24/7 detenciones',
+      'Turno para detenciones',
       'Apoyo ex PDI · 20+ años',
     ],
     waMessage:
@@ -335,11 +335,11 @@ export const ley20000Drogas: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · 100% reservado',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito defensa por una causa de Ley 20.000 (drogas) en Copiapó.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/defensa-activa',

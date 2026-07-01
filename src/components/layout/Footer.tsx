@@ -81,7 +81,7 @@ export function Footer() {
                 {
                   Icon: MessageCircle,
                   href: 'https://wa.me/56955391302',
-                  label: 'WhatsApp 24/7',
+                  label: 'WhatsApp',
                   external: true,
                 },
                 {

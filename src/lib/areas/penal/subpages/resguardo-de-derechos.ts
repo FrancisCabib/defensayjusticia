@@ -33,7 +33,7 @@ export const resguardoDeDerechos: PenalSubpageConfig = {
   meta: {
     title: 'Resguardo de Derechos del Imputado en Copiapó',
     description:
-      'Resguardo de garantías procesales del imputado en Copiapó: derecho a defensa, a guardar silencio y presunción de inocencia. Atención 24/7 por WhatsApp.',
+      'Resguardo de garantías procesales del imputado en Copiapó: derecho a defensa, a guardar silencio y presunción de inocencia. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -273,11 +273,11 @@ export const resguardoDeDerechos: PenalSubpageConfig = {
       },
       {
         q: '¿Lo que les cuento queda 100% reservado?',
-        a: 'Sí. Todo lo conversado queda amparado por el secreto profesional y no puede usarse en tu contra. Si prefieres, puedes empezar la consulta por WhatsApp sin dar tu nombre completo y te respondemos igual.',
+        a: 'Sí. Todo lo conversado queda amparado por el secreto profesional y no puede usarse en tu contra. La primera consulta es sin compromiso.',
       },
       {
         q: '¿Cuánto cuesta un caso de resguardo de garantías?',
-        a: 'Pactamos un honorario fijo por etapa procesal: revisión inicial de diligencias, presentación de recursos y juicio oral si el caso llega. Te entregamos el detalle por escrito antes de empezar. La primera reunión es sin compromiso y ahí te damos un rango realista según la complejidad.',
+        a: 'Pactamos un honorario claro por etapa procesal: revisión inicial de diligencias, presentación de recursos y juicio oral si el caso llega. Te entregamos el detalle por escrito antes de empezar. La primera reunión es sin compromiso y ahí te damos un rango realista según la complejidad.',
       },
       {
         q: 'Me dejaron en prisión preventiva, ¿se puede revisar?',
@@ -293,11 +293,11 @@ export const resguardoDeDerechos: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · 100% reservado',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito asegurar que se respeten mis derechos como imputado en Copiapó. Quiero agendar una consulta.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/defensa-activa',

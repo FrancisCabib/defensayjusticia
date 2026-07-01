@@ -18,6 +18,7 @@ import {
 import { useRef } from 'react';
 import { SplitText } from '@/components/ui/motion/SplitText';
 import { Magnetic } from '@/components/ui/motion/MagneticButton';
+import { HeroBackdrop } from '@/components/ui/HeroBackdrop';
 import { waLink } from '@/lib/wa';
 import type { AreaConfig } from '@/lib/areas';
 
@@ -50,7 +51,7 @@ export function ServiceHero({ area }: Props) {
   return (
     <section
       ref={ref}
-      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-gradient-to-b from-cloud to-white overflow-hidden"
+      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-slate-900 overflow-hidden"
     >
       {/* Decorative parallax blob */}
       <motion.div
@@ -81,6 +82,8 @@ export function ServiceHero({ area }: Props) {
         <Identity strokeWidth={0.6} className="w-full h-full" />
       </motion.div>
 
+      <HeroBackdrop />
+
       <div className="container-main relative z-10">
         {/* Breadcrumb */}
         <motion.nav
@@ -88,17 +91,17 @@ export function ServiceHero({ area }: Props) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           aria-label="Breadcrumb"
-          className="flex items-center gap-2 text-sm text-slate-500 mb-8"
+          className="flex items-center gap-2 text-sm text-slate-300 mb-8"
         >
-          <Link href="/" className="hover:text-slate-900 transition-colors">
+          <Link href="/" className="hover:text-white transition-colors">
             Inicio
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href="/#servicios" className="hover:text-slate-900 transition-colors">
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
+          <Link href="/#servicios" className="hover:text-white transition-colors">
             Áreas
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-slate-900 font-medium">{area.hero.eyebrow}</span>
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
+          <span className="text-white font-medium">{area.hero.eyebrow}</span>
         </motion.nav>
 
         {/* Deadline countdown chip — variant */}
@@ -133,7 +136,7 @@ export function ServiceHero({ area }: Props) {
               {area.hero.eyebrow}
             </motion.div>
 
-            <h1 className="font-display text-[2rem] sm:text-[2.5rem] md:text-[3.25rem] lg:text-[3.75rem] leading-[1.05] tracking-[-0.025em] font-semibold text-slate-900">
+            <h1 className="font-display text-[2rem] sm:text-[2.5rem] md:text-[3.25rem] lg:text-[3.75rem] leading-[1.05] tracking-[-0.025em] font-semibold text-white">
               <SplitText immediate delay={0.1} stagger={0.05} duration={0.7}>
                 {area.hero.titlePlain}
               </SplitText>{' '}
@@ -141,7 +144,7 @@ export function ServiceHero({ area }: Props) {
                 initial={reduced ? false : { opacity: 0, y: 22 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.75, ease: [0.22, 1, 0.36, 1] }}
-                className="accent-italic text-accent-600 font-normal inline-block relative"
+                className="accent-italic text-accent-300 font-normal inline-block relative"
               >
                 {area.hero.titleAccent}
                 <motion.span
@@ -162,7 +165,7 @@ export function ServiceHero({ area }: Props) {
               initial={reduced ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-6 text-lg text-slate-600 leading-relaxed max-w-2xl"
+              className="mt-6 text-lg text-slate-200 leading-relaxed max-w-2xl"
             >
               {area.hero.valueProp}
             </motion.p>
@@ -173,11 +176,11 @@ export function ServiceHero({ area }: Props) {
                 initial={reduced ? false : { opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 1.3 }}
-                className="mt-4 inline-flex items-center gap-2 text-sm text-slate-600"
+                className="mt-4 inline-flex items-center gap-2 text-sm text-slate-200"
               >
-                <Shield className="w-4 h-4 text-accent-600" />
+                <Shield className="w-4 h-4 text-accent-300" />
                 <span className="font-medium">100% confidencial</span>
-                <span className="text-slate-400">·</span>
+                <span className="text-slate-500">·</span>
                 <span>Tu situación queda en reserva profesional</span>
               </motion.div>
             )}
@@ -291,7 +294,7 @@ export function ServiceHero({ area }: Props) {
                   <div>
                     <div className="text-sm font-semibold text-slate-900">
                       {variants?.urgency24x7
-                        ? 'Atención 24/7'
+                        ? 'Atención urgente'
                         : 'Atención inmediata'}
                     </div>
                     <div className="text-xs text-slate-500 mt-0.5">

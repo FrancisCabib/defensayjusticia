@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { Magnetic } from '@/components/ui/motion/MagneticButton';
 import { SplitText } from '@/components/ui/motion/SplitText';
+import { HeroBackdrop } from '@/components/ui/HeroBackdrop';
 import { waLink, TEL_HREF, TEL_DISPLAY } from '@/lib/wa';
 import type { LaboralSubpageConfig } from '@/lib/areas/laboral/subpages/types';
 
@@ -51,7 +52,7 @@ export function LaboralSubpageHero({ config }: Props) {
   const renderMarkdown = (text: string) =>
     text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
       part.startsWith('**') && part.endsWith('**') ? (
-        <strong key={i} className="font-semibold text-slate-900">
+        <strong key={i} className="font-semibold text-white">
           {part.slice(2, -2)}
         </strong>
       ) : (
@@ -62,7 +63,7 @@ export function LaboralSubpageHero({ config }: Props) {
   return (
     <section
       ref={ref}
-      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-gradient-to-b from-cloud via-cloud to-white overflow-hidden"
+      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-slate-900 overflow-hidden"
     >
       {/* Ledger ruling — textura de hoja de liquidación */}
       <div
@@ -105,6 +106,8 @@ export function LaboralSubpageHero({ config }: Props) {
         <span className="block w-px h-32 bg-gradient-to-b from-accent-500/80 via-accent-500/40 to-transparent" />
       </motion.div>
 
+      <HeroBackdrop />
+
       <div className="container-main relative z-10">
         {/* Breadcrumb */}
         <motion.nav
@@ -112,27 +115,27 @@ export function LaboralSubpageHero({ config }: Props) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           aria-label="Breadcrumb"
-          className="flex items-center gap-2 text-sm text-slate-500 mb-7"
+          className="flex items-center gap-2 text-sm text-slate-300 mb-7"
         >
-          <Link href="/" className="hover:text-slate-900 transition-colors">
+          <Link href="/" className="hover:text-white transition-colors">
             Inicio
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
           <Link
             href="/#servicios"
-            className="hover:text-slate-900 transition-colors"
+            className="hover:text-white transition-colors"
           >
             Áreas
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
           <Link
             href="/derecho-laboral"
-            className="hover:text-slate-900 transition-colors"
+            className="hover:text-white transition-colors"
           >
             Derecho Laboral
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-slate-900 font-medium">
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
+          <span className="text-white font-medium">
             {config.hero.titleAccent}
           </span>
         </motion.nav>
@@ -151,8 +154,8 @@ export function LaboralSubpageHero({ config }: Props) {
                 <span className="w-1.5 h-1.5 rounded-full bg-accent-500" />
                 {config.hero.eyebrow}
               </span>
-              <span className="hidden sm:flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.18em] text-slate-500 uppercase tabular-nums">
-                <span className="block w-5 h-px bg-slate-300" />
+              <span className="hidden sm:flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.18em] text-slate-300 uppercase tabular-nums">
+                <span className="block w-5 h-px bg-slate-500" />
                 Causa laboral · Copiapó
               </span>
             </motion.div>
@@ -180,7 +183,7 @@ export function LaboralSubpageHero({ config }: Props) {
               </motion.div>
             )}
 
-            <h1 className="font-display text-[2.1rem] sm:text-[2.65rem] md:text-[3.4rem] lg:text-[3.9rem] leading-[1.02] tracking-[-0.03em] font-semibold text-slate-900">
+            <h1 className="font-display text-[2.1rem] sm:text-[2.65rem] md:text-[3.4rem] lg:text-[3.9rem] leading-[1.02] tracking-[-0.03em] font-semibold text-white">
               <SplitText immediate delay={0.1} stagger={0.045} duration={0.7}>
                 {config.hero.titlePlain}
               </SplitText>{' '}
@@ -193,7 +196,7 @@ export function LaboralSubpageHero({ config }: Props) {
                   delay: 0.75,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="accent-italic text-accent-600 font-normal inline-block relative mt-1"
+                className="accent-italic text-accent-300 font-normal inline-block relative mt-1"
               >
                 {config.hero.titleAccent}
                 <motion.span
@@ -220,11 +223,11 @@ export function LaboralSubpageHero({ config }: Props) {
               transition={{ duration: 0.7, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
               className="mt-7 space-y-4 max-w-2xl"
             >
-              <p className="text-lg text-slate-700 leading-relaxed">
+              <p className="text-lg text-slate-100 leading-relaxed">
                 {renderMarkdown(subhead1)}
               </p>
               {subhead2 && (
-                <p className="text-base text-slate-500 leading-relaxed">
+                <p className="text-base text-slate-300 leading-relaxed">
                   {renderMarkdown(subhead2)}
                 </p>
               )}
@@ -288,11 +291,11 @@ export function LaboralSubpageHero({ config }: Props) {
               initial={reduced ? false : { opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 1.65 }}
-              className="mt-5 inline-flex items-center gap-2 text-xs text-slate-500"
+              className="mt-5 inline-flex items-center gap-2 text-xs text-slate-300"
             >
-              <Scale className="w-3.5 h-3.5 text-accent-600" />
+              <Scale className="w-3.5 h-3.5 text-accent-300" />
               <span>
-                Primera evaluación sin compromiso · honorarios cerrados o cuota litis
+                Primera evaluación sin compromiso · honorarios claros o cuota litis
               </span>
             </motion.div>
           </div>
@@ -346,8 +349,8 @@ export function LaboralSubpageHero({ config }: Props) {
               {/* Stat grid */}
               <dl className="grid grid-cols-3 gap-3 my-5">
                 {[
-                  { value: '92%', label: 'Conciliaciones\nfavorables' },
-                  { value: '180+', label: 'Casos\nlaborales 2024' },
+                  { value: '180+', label: 'Casos\nlaborales' },
+                  { value: '60d', label: 'Plazo para\ndemandar' },
                   { value: '<24h', label: 'Respuesta\ninicial' },
                 ].map((s) => (
                   <div key={s.value}>

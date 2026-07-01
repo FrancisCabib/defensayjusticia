@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { Reveal, RevealStagger, StaggerItem } from '@/components/ui/motion/Reveal';
 import { Magnetic } from '@/components/ui/motion/MagneticButton';
 import { MaskReveal } from '@/components/ui/motion/MaskReveal';
+import { MAILTO_HREF } from '@/lib/wa';
 
 interface Member {
   name: string;
@@ -16,16 +17,22 @@ interface Member {
 
 const team: Member[] = [
   {
-    name: 'Alfonso Araya',
-    role: 'Abogado laboral',
-    area: 'Laboral',
-    image: '/equipo/alfonso-araya.webp',
-  },
-  {
     name: 'Raúl Peña',
     role: 'Abogado penalista',
     area: 'Penal',
     image: '/equipo/raul-pena.webp',
+  },
+  {
+    name: 'Verardo Rojas',
+    role: 'Abogado penalista',
+    area: 'Penal',
+    image: '/equipo/verardo-rojas.webp',
+  },
+  {
+    name: 'Alfonso Araya',
+    role: 'Abogado laboral',
+    area: 'Laboral',
+    image: '/equipo/alfonso-araya.webp',
   },
   {
     name: 'Iván Sáez',
@@ -50,12 +57,6 @@ const team: Member[] = [
     role: 'Abogado laboral',
     area: 'Laboral',
     image: '/equipo/diego-cortes.webp',
-  },
-  {
-    name: 'Verardo Rojas',
-    role: 'Abogado penalista',
-    area: 'Penal',
-    image: '/equipo/verardo-rojas.webp',
   },
 ];
 
@@ -138,14 +139,12 @@ export function TeamSection() {
                     </motion.span>
                     <Magnetic strength={0.4}>
                       <motion.a
-                        href="https://wa.me/56955391302"
-                        target="_blank"
-                        rel="noopener"
+                        href={MAILTO_HREF}
                         whileHover={reduced ? undefined : { rotate: 12, scale: 1.08 }}
                         whileTap={reduced ? undefined : { scale: 0.92 }}
                         transition={{ type: 'spring', stiffness: 320, damping: 18 }}
                         className="w-9 h-9 rounded-full bg-white text-slate-900 flex items-center justify-center shadow-md hover:bg-accent-500 hover:text-white transition-colors"
-                        aria-label={`Contactar a ${m.name}`}
+                        aria-label={`Escribir a ${m.name}`}
                       >
                         <Mail className="w-4 h-4" />
                       </motion.a>

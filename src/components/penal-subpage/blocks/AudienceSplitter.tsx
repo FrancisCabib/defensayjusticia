@@ -27,7 +27,7 @@ const accentMap = {
     accentBar: 'from-red-500 via-red-600 to-red-700',
     cta: 'bg-red-600 hover:bg-red-700 text-white',
     ctaIcon: Phone,
-    role: 'Familia · 24/7',
+    role: 'Familia · urgente',
   },
   gold: {
     chip: 'Imputado / Acusado',

@@ -32,9 +32,9 @@ export const defensaActiva: PenalSubpageConfig = {
   },
 
   meta: {
-    title: 'Defensa Penal Activa 24/7 en Copiapó | Defensa y Justicia',
+    title: 'Defensa Penal Activa en Copiapó | Defensa y Justicia',
     description:
-      'Defensa penal activa en Copiapó: control de detención, investigación paralela y salidas alternativas. Atención 24/7 por WhatsApp. Apoyo investigativo de ex PDI.',
+      'Defensa penal activa en Copiapó: control de detención, investigación paralela y salidas alternativas. Atención por WhatsApp también para detenciones. Apoyo investigativo de ex PDI.',
   },
 
   hero: {
@@ -43,7 +43,7 @@ export const defensaActiva: PenalSubpageConfig = {
     titleAccent: 'Defensa activa',
     titleEnd: 'desde el día 1',
     subhead:
-      'Si te detuvieron, te están investigando o ya fuiste condenado, cada hora que pasa sin defensa es prueba que se pierde y derechos que se renuncian sin querer. Litigamos en el Juzgado de Garantía y Tribunal Oral en lo Penal de Copiapó con apoyo investigativo de un ex detective de la PDI.\n\nAtendemos detenciones por WhatsApp a cualquier hora. Para consultas no urgentes agendamos dentro de 48 horas hábiles.',
+      'Si te detuvieron, te están investigando o ya fuiste condenado, cada hora que pasa sin defensa es prueba que se pierde y derechos que se renuncian sin querer. Litigamos en el Juzgado de Garantía y Tribunal Oral en lo Penal de Copiapó con apoyo investigativo de un ex detective de la PDI.\n\nAtendemos detenciones por WhatsApp a cualquier hora. Para consultas no urgentes agendamos a la brevedad.',
     trustChips: [
       'Juzgado de Garantía Copiapó',
       'Apoyo ex PDI · 20+ años',
@@ -100,7 +100,7 @@ export const defensaActiva: PenalSubpageConfig = {
         icon: Siren,
         audience: 'familia',
         title: 'Detuvieron a un familiar',
-        body: 'Carabineros o PDI detuvieron a alguien cercano. Las próximas horas son críticas. Atendemos esta llamada 24/7.',
+        body: 'Carabineros o PDI detuvieron a alguien cercano. Las próximas horas son críticas. Atendemos esta llamada por WhatsApp.',
         ctaLabel: 'Llamar AHORA',
         waMessage:
           'URGENTE. Detuvieron a un familiar en Copiapó. Necesito abogado AHORA.',
@@ -277,11 +277,11 @@ export const defensaActiva: PenalSubpageConfig = {
       },
       {
         q: '¿Lo que les cuento queda 100% reservado?',
-        a: 'Sí. Todo lo conversado queda amparado por secreto profesional y no puede ser usado en tu contra. Si prefieres, puedes empezar la consulta por WhatsApp sin dar tu nombre completo y nosotros te respondemos igual.',
+        a: 'Sí. Todo lo conversado queda amparado por secreto profesional y no puede ser usado en tu contra. La primera consulta es sin compromiso.',
       },
       {
         q: '¿Cuánto cuesta una defensa penal con ustedes?',
-        a: 'Pactamos honorario fijo por etapa procesal (investigación, preparación de juicio, juicio oral). Te entregamos el detalle por escrito antes de empezar. No cobramos por audiencia ni por hora. En la primera reunión (sin compromiso) te decimos un rango realista según la complejidad.',
+        a: 'Pactamos un honorario claro por etapa procesal (investigación, preparación de juicio, juicio oral). Te entregamos el detalle por escrito antes de empezar. No cobramos por audiencia ni por hora. En la primera reunión (sin compromiso) te decimos un rango realista según la complejidad.',
       },
       {
         q: 'Detuvieron a un familiar, ¿qué hago en los próximos 30 minutos?',
@@ -305,11 +305,11 @@ export const defensaActiva: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · 100% reservado',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito agendar una consulta urgente con un abogado penalista en Copiapó.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/control-de-detencion',

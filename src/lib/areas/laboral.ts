@@ -22,7 +22,7 @@ export const laboralArea: AreaConfig = {
   meta: {
     title: 'Abogado Laboral en Copiapó | Defensa y Justicia',
     description:
-      'Defendemos trabajadores en Copiapó: despidos injustificados, nulidad del despido, tutela laboral, acoso y finiquitos mal liquidados. Más de 180 casos en 2024.',
+      'Defendemos trabajadores en Copiapó: despidos injustificados, nulidad del despido, tutela laboral, acoso y finiquitos mal liquidados. Más de 180 casos resueltos.',
   },
 
   hero: {
@@ -31,8 +31,8 @@ export const laboralArea: AreaConfig = {
     titleAccent: 'trabajadores',
     titleEnd: 'en Atacama',
     valueProp:
-      '¿Te despidieron sin causa, no te pagaron tu finiquito o sufres acoso laboral? Llevamos tu caso al Juzgado de Letras del Trabajo de Copiapó con honorarios cerrados desde la primera reunión.',
-    statChip: '180+ casos · 2024',
+      '¿Te despidieron sin causa, no te pagaron tu finiquito o sufres acoso laboral? Llevamos tu caso al Juzgado de Letras del Trabajo de Copiapó con una evaluación inicial sin compromiso.',
+    statChip: '180+ casos',
     contactHint: 'Respondemos en menos de 24 h',
   },
 
@@ -131,8 +131,7 @@ export const laboralArea: AreaConfig = {
       },
     ],
     metrics: [
-      { num: '180+', label: 'Casos laborales en 2024' },
-      { num: '92%', label: 'Conciliaciones favorables' },
+      { num: '180+', label: 'Casos laborales resueltos' },
       { num: '60 días', label: 'Plazo para demandar el despido' },
       { num: '<24 h', label: 'Tiempo de respuesta inicial' },
     ],

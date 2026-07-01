@@ -15,15 +15,16 @@ import { Spotlight } from '@/components/ui/motion/Spotlight';
 import { BorderDraw } from '@/components/ui/motion/BorderDraw';
 
 const tribunals = [
-  'Juzgado de Garantía de Copiapó',
+  'Juzgado de Garantía',
   'Tribunal Oral en lo Penal',
   'Tribunal de Familia',
   'Juzgado de Letras del Trabajo',
-  'Tribunal Tributario y Aduanero de Atacama',
+  'Tribunal Tributario y Aduanero',
+  'Corte de Apelaciones',
+  'Corte Suprema',
 ];
 
 const metrics = [
-  { num: '+1.000', label: 'Casos resueltos' },
   { num: '5', label: 'Áreas de práctica' },
   { num: '20+', label: 'Años de experiencia' },
   { num: '7', label: 'Abogados especializados' },
@@ -75,7 +76,7 @@ export function CredentialsSection() {
             </Reveal>
             <Reveal from="up" delay={0.08}>
               <h2 className="text-white text-3xl md:text-5xl font-semibold tracking-tight leading-[1.05]">
-                Más de 1.000 casos resueltos en{' '}
+                Presencia diaria en los tribunales de{' '}
                 <span className="accent-italic text-gold-300 font-normal relative inline-block">
                   Copiapó
                   <motion.span
@@ -95,15 +96,19 @@ export function CredentialsSection() {
             <div className="mt-8 space-y-5 text-slate-300 leading-relaxed text-base md:text-lg">
               <Reveal from="up" delay={0.18}>
                 <p>
-                  Defensa &amp; Justicia es un estudio jurídico de Copiapó con presencia diaria en
-                  los tribunales de Atacama.
+                  Defensa y Justicia es un estudio jurídico de Copiapó con presencia diaria en
+                  los tribunales de la Región de Atacama.
                 </p>
               </Reveal>
               <Reveal from="up" delay={0.26}>
                 <p>
-                  Contamos con un <span className="text-white font-medium">ex detective de la Policía de Investigaciones (PDI) con más de 20 años de trayectoria en investigación criminal</span>.
-                  Eso nos permite anticipar la estrategia de la contraparte y reunir pruebas que
-                  otros estudios pasan por alto.
+                  Contamos con un equipo multidisciplinario de abogados especialistas en derecho
+                  penal, tributario, civil, de familia y laboral. Entre ellos, un{' '}
+                  <span className="text-white font-medium">ex detective de la Policía de Investigaciones de Chile con más de 20 años de trayectoria en investigación criminal</span>
+                  {' '}—con experiencia en delitos económicos, narcotráfico, delitos sexuales y
+                  delitos de alta complejidad como robos o delitos violentos—. Eso nos permite
+                  anticipar la estrategia de la contraparte y reunir pruebas que otros estudios
+                  pasan por alto.
                 </p>
               </Reveal>
             </div>
@@ -204,7 +209,7 @@ export function CredentialsSection() {
         {/* Métricas — 4 números destacados con counter animado */}
         <RevealStagger
           stagger={0.12}
-          className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 pt-10 border-t border-white/10"
+          className="grid grid-cols-3 gap-6 lg:gap-8 pt-10 border-t border-white/10"
         >
           {metrics.map((m) => (
             <StaggerItem key={m.label} className="group/metric">

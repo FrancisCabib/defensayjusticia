@@ -322,7 +322,7 @@ export const recursosAdministrativosYReclamaciones: CivilSubpageConfig = {
     waMessage:
       'Hola, necesito recurrir un acto administrativo en Copiapó. Tengo plazos:',
     guarantees: [
-      'Diagnóstico en 24 horas hábiles',
+      'Diagnóstico en 24 horas',
       'Honorario fijo por escrito',
       'Reposición y jerárquico en un solo escrito',
       'Confidencialidad absoluta',

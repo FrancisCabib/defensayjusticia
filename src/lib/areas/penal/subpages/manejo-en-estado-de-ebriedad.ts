@@ -35,7 +35,7 @@ export const manejoEnEstadoDeEbriedad: PenalSubpageConfig = {
   meta: {
     title: 'Manejo en Estado de Ebriedad en Copiapó | D&J',
     description:
-      'Defensa penal por manejo en estado de ebriedad en Copiapó: impugnación de alcotest y alcoholemia, suspensión de licencia y Ley Emilia. Atención 24/7.',
+      'Defensa penal por manejo en estado de ebriedad en Copiapó: impugnación de alcotest y alcoholemia, suspensión de licencia y Ley Emilia. Atención por WhatsApp para detenciones.',
   },
 
   hero: {
@@ -44,11 +44,11 @@ export const manejoEnEstadoDeEbriedad: PenalSubpageConfig = {
     titleAccent: 'manejo en estado de ebriedad',
     titleEnd: 'en Copiapó',
     subhead:
-      'Soplaste positivo en un control o te detuvieron por conducir con alcohol. El proceso ya empezó: hay control de detención, riesgo de suspensión de licencia y, si hubo lesionados, puede aplicar la Ley Emilia. Muchas causas se ganan o se reducen impugnando una prueba mal tomada.\n\nAtendemos detenciones 24/7. Antes de declarar o de aceptar un procedimiento abreviado, deja que revisemos cómo se tomó el alcotest.',
+      'Soplaste positivo en un control o te detuvieron por conducir con alcohol. El proceso ya empezó: hay control de detención, riesgo de suspensión de licencia y, si hubo lesionados, puede aplicar la Ley Emilia. Muchas causas se ganan o se reducen impugnando una prueba mal tomada.\n\nAtendemos detenciones por WhatsApp. Antes de declarar o de aceptar un procedimiento abreviado, deja que revisemos cómo se tomó el alcotest.',
     trustChips: [
       'Impugnación de alcotest',
       'Juzgado de Garantía Copiapó',
-      'Atención 24/7 detenciones',
+      'Turno para detenciones',
     ],
     waMessage:
       'Hola, tengo una causa por manejo en estado de ebriedad en Copiapó. Mi situación es:',
@@ -342,11 +342,11 @@ export const manejoEnEstadoDeEbriedad: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · antes de declarar',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Antes de aceptar un procedimiento abreviado, deja que revisemos tu caso.',
+      'Atención por WhatsApp para detenciones. Antes de aceptar un procedimiento abreviado, deja que revisemos tu caso.',
     waMessage:
       'Hola, necesito defensa por manejo en estado de ebriedad en Copiapó.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/delitos-de-la-ley-de-transito',

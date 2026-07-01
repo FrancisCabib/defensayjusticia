@@ -37,7 +37,7 @@ const testimonials: Testimonial[] = [
     area: 'Tributario',
     rating: 5,
     quote:
-      'El SII me liquidó por más de 50 millones. Pensé que era el fin de mi pyme. Lo resolvieron con una rebaja del 92%.',
+      'El SII me liquidó por más de 50 millones. Pensé que era el fin de mi pyme. Lo resolvieron con una rebaja que salvó mi negocio.',
   },
   {
     name: 'Alejandra Silva',
@@ -103,16 +103,7 @@ export function TestimonialsSection() {
               transition={{ delay: 1, duration: 0.4 }}
               className="text-sm font-semibold text-slate-900"
             >
-              4.9 / 5
-            </motion.span>
-            <motion.span
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: 1.1, duration: 0.4 }}
-              className="text-sm text-slate-500"
-            >
-              · basado en 230+ reseñas en Google
+              Reseñas verificadas en Google
             </motion.span>
           </div>
         </Reveal>

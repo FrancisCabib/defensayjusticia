@@ -22,7 +22,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "Abogados en Copiapó | Defensa y Justicia",
   description:
-    "Abogados en Copiapó con más de 1.000 casos resueltos. Derecho laboral, penal, tributario, civil y de familia en Atacama. Honorarios claros desde la primera consulta.",
+    "Abogados especializados en Copiapó: derecho laboral, penal, tributario, civil y de familia en la Región de Atacama. Honorarios claros desde la primera consulta.",
 };
 
 export default function RootLayout({

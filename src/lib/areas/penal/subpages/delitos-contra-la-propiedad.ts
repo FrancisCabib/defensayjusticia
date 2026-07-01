@@ -31,7 +31,7 @@ export const delitosContraLaPropiedad: PenalSubpageConfig = {
   meta: {
     title: 'Robo, Hurto y Estafa en Copiapó | Defensa y Justicia',
     description:
-      'Defensa y querella en delitos contra la propiedad en Copiapó: robo, hurto, estafa, receptación y apropiación indebida. Atención 24/7 por WhatsApp.',
+      'Defensa y querella en delitos contra la propiedad en Copiapó: robo, hurto, estafa, receptación y apropiación indebida. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -40,7 +40,7 @@ export const delitosContraLaPropiedad: PenalSubpageConfig = {
     titleAccent: 'delitos contra la propiedad',
     titleEnd: 'en Copiapó',
     subhead:
-      'Robo, hurto, estafa, receptación o apropiación indebida: tanto si te detuvieron como imputado como si fuiste víctima, la defensa o la querella tempranas cambian el resultado. Muchas de estas causas se resuelven con salidas alternativas durante la investigación, antes de llegar a juicio.\n\nAtendemos detenciones por flagrancia 24/7. Para denuncias y querellas, agendamos dentro de 48 horas hábiles.',
+      'Robo, hurto, estafa, receptación o apropiación indebida: tanto si te detuvieron como imputado como si fuiste víctima, la defensa o la querella tempranas cambian el resultado. Muchas de estas causas se resuelven con salidas alternativas durante la investigación, antes de llegar a juicio.\n\nAtendemos detenciones por flagrancia por WhatsApp. Para denuncias y querellas, agendamos a la brevedad.',
     trustChips: [
       'Juzgado de Garantía Copiapó',
       'Imputados y víctimas',
@@ -97,7 +97,7 @@ export const delitosContraLaPropiedad: PenalSubpageConfig = {
         icon: Building2,
         audience: 'victima',
         title: 'Tu empresa sufrió un fraude',
-        body: 'Apropiación indebida, fraude interno o cheques sin fondos. Combinamos la querella penal con la acción civil de recuperación.',
+        body: 'Apropiación indebida, fraude interno o cheques sin fondos. Combinamos la querella penal con la acción civil.',
         ctaLabel: 'Asesoría para mi empresa',
         waMessage:
           'Hola, mi empresa en Copiapó sufrió un fraude o apropiación indebida y necesito asesoría.',
@@ -339,11 +339,11 @@ export const delitosContraLaPropiedad: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · sin compromiso',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para denuncias y querellas, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para denuncias y querellas, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito asesoría por un delito contra la propiedad en Copiapó (robo, hurto o estafa).',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/defensa-activa',

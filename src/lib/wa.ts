@@ -24,3 +24,10 @@ export function waLink(message?: string): string {
  */
 export const TEL_HREF = 'tel:+56955391302';
 export const TEL_DISPLAY = '+56 9 5539 1302';
+
+/**
+ * Correo de oficina. Es el primer contacto que debe recibir cada consulta
+ * (el cliente lo prioriza sobre los correos individuales).
+ */
+export const EMAIL = 'contacto@defensayjusticia.cl';
+export const MAILTO_HREF = `mailto:${EMAIL}`;

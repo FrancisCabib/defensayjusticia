@@ -336,7 +336,7 @@ export const delitosSexuales: PenalSubpageConfig = {
       },
       {
         q: '¿Toda la consulta es realmente confidencial?',
-        a: 'Sí. Todo lo que converses con nosotros queda bajo secreto profesional y no puede usarse en tu contra. Puedes hacer una primera consulta por WhatsApp sin entregar tu nombre completo. Entendemos lo difícil que es dar este paso y lo tratamos con la reserva y el cuidado que corresponde.',
+        a: 'Sí. Todo lo que converses con nosotros queda bajo secreto profesional y no puede usarse en tu contra. Entendemos lo difícil que es dar este paso y lo tratamos con la reserva y el cuidado que corresponde.',
       },
     ],
   },

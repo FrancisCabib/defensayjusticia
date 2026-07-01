@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { Magnetic } from '@/components/ui/motion/MagneticButton';
 import { SplitText } from '@/components/ui/motion/SplitText';
+import { HeroBackdrop } from '@/components/ui/HeroBackdrop';
 import { waLink, TEL_HREF, TEL_DISPLAY } from '@/lib/wa';
 import type { PenalSubpageConfig } from '@/lib/areas/penal/subpages/types';
 
@@ -49,7 +50,7 @@ export function PenalSubpageHero({ config }: Props) {
   return (
     <section
       ref={ref}
-      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-gradient-to-b from-cloud via-cloud to-white overflow-hidden"
+      className="relative pt-28 md:pt-32 pb-20 md:pb-28 bg-slate-900 overflow-hidden"
     >
       {/* Decorative parallax */}
       <motion.div
@@ -79,10 +80,12 @@ export function PenalSubpageHero({ config }: Props) {
           className="text-[10px] font-bold tracking-[0.4em] text-slate-500 uppercase"
           style={{ writingMode: 'vertical-rl' }}
         >
-          ATENCION · 24·7 · DETENCIONES
+          ATENCION · DETENCIONES
         </div>
         <span className="block w-px h-32 bg-gradient-to-b from-accent-500/80 via-accent-500/40 to-transparent" />
       </motion.div>
+
+      <HeroBackdrop />
 
       <div className="container-main relative z-10">
         {/* Breadcrumb */}
@@ -91,24 +94,24 @@ export function PenalSubpageHero({ config }: Props) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           aria-label="Breadcrumb"
-          className="flex items-center gap-2 text-sm text-slate-500 mb-7"
+          className="flex items-center gap-2 text-sm text-slate-300 mb-7"
         >
-          <Link href="/" className="hover:text-slate-900 transition-colors">
+          <Link href="/" className="hover:text-white transition-colors">
             Inicio
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href="/#servicios" className="hover:text-slate-900 transition-colors">
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
+          <Link href="/#servicios" className="hover:text-white transition-colors">
             Áreas
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
           <Link
             href="/derecho-penal"
-            className="hover:text-slate-900 transition-colors"
+            className="hover:text-white transition-colors"
           >
             Derecho Penal
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-slate-900 font-medium">
+          <ChevronRight className="w-3.5 h-3.5 text-slate-500" />
+          <span className="text-white font-medium">
             {config.hero.titleAccent}
           </span>
         </motion.nav>
@@ -127,8 +130,8 @@ export function PenalSubpageHero({ config }: Props) {
                 <span className="w-1.5 h-1.5 rounded-full bg-accent-500" />
                 {config.hero.eyebrow}
               </span>
-              <span className="hidden sm:flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.18em] text-slate-500 uppercase tabular-nums">
-                <span className="block w-5 h-px bg-slate-300" />
+              <span className="hidden sm:flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.18em] text-slate-300 uppercase tabular-nums">
+                <span className="block w-5 h-px bg-slate-500" />
                 Expediente · 01·24h
               </span>
             </motion.div>
@@ -146,7 +149,7 @@ export function PenalSubpageHero({ config }: Props) {
               </motion.div>
             )}
 
-            <h1 className="font-display text-[2.1rem] sm:text-[2.65rem] md:text-[3.4rem] lg:text-[3.9rem] leading-[1.02] tracking-[-0.03em] font-semibold text-slate-900">
+            <h1 className="font-display text-[2.1rem] sm:text-[2.65rem] md:text-[3.4rem] lg:text-[3.9rem] leading-[1.02] tracking-[-0.03em] font-semibold text-white">
               <SplitText immediate delay={0.1} stagger={0.045} duration={0.7}>
                 {config.hero.titlePlain}
               </SplitText>{' '}
@@ -159,7 +162,7 @@ export function PenalSubpageHero({ config }: Props) {
                   delay: 0.75,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="accent-italic text-accent-600 font-normal inline-block relative mt-1"
+                className="accent-italic text-accent-300 font-normal inline-block relative mt-1"
               >
                 {config.hero.titleAccent}
                 <motion.span
@@ -186,11 +189,11 @@ export function PenalSubpageHero({ config }: Props) {
               transition={{ duration: 0.7, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
               className="mt-7 space-y-4 max-w-2xl"
             >
-              <p className="text-lg text-slate-700 leading-relaxed">
+              <p className="text-lg text-slate-100 leading-relaxed">
                 {subhead1}
               </p>
               {subhead2 && (
-                <p className="text-base text-slate-500 leading-relaxed">
+                <p className="text-base text-slate-300 leading-relaxed">
                   {subhead2}
                 </p>
               )}
@@ -254,11 +257,11 @@ export function PenalSubpageHero({ config }: Props) {
               initial={reduced ? false : { opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 1.65 }}
-              className="mt-5 inline-flex items-center gap-2 text-xs text-slate-500"
+              className="mt-5 inline-flex items-center gap-2 text-xs text-slate-300"
             >
-              <Shield className="w-3.5 h-3.5 text-accent-600" />
+              <Shield className="w-3.5 h-3.5 text-accent-300" />
               <span>
-                100% confidencial · puedes consultarnos sin dar tu nombre completo
+                100% confidencial
               </span>
             </motion.div>
           </div>
@@ -313,7 +316,7 @@ export function PenalSubpageHero({ config }: Props) {
               <dl className="grid grid-cols-3 gap-3 my-5">
                 {[
                   { value: '<2h', label: 'Llegada\ncontrol detención' },
-                  { value: '24·7', label: 'Atención\ndetenciones' },
+                  { value: 'Turno', label: 'Atención\ndetenciones' },
                   { value: '20+', label: 'Años PDI\napoyo invest.' },
                 ].map((s) => (
                   <div key={s.value}>

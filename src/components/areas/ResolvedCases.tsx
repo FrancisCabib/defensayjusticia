@@ -75,11 +75,6 @@ export function ResolvedCases({ area }: Props) {
                   className="absolute top-5 right-5 w-5 h-5 text-accent-300/60 group-hover/case:text-accent-500 transition-colors"
                 />
 
-                {/* Date chip */}
-                <div className="inline-flex items-center px-2.5 py-1 bg-accent-50 text-accent-700 text-xs font-semibold rounded-md mb-4 relative z-10">
-                  {c.date}
-                </div>
-
                 {/* Type */}
                 <h3 className="text-lg font-semibold text-slate-900 leading-snug mb-2 relative z-10">
                   {c.type}

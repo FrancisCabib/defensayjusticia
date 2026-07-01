@@ -46,7 +46,7 @@ const services: Service[] = [
     examples: ['Despido injustificado', 'Nulidad del despido', 'Tutela laboral', 'Acoso laboral'],
     cta: 'Ver soluciones laborales',
     href: '/derecho-laboral',
-    stat: '180+ casos · 2024',
+    stat: '180+ casos',
     iconLoop: {
       y: [0, -2, 0],
       rotate: [0, -3, 0, 3, 0],
@@ -61,7 +61,7 @@ const services: Service[] = [
     examples: ['Detenciones', 'Delitos contra la propiedad', 'Querellas'],
     cta: 'Ver defensa penal',
     href: '/derecho-penal',
-    stat: '94% favorables',
+    stat: 'Apoyo investigativo ex-PDI',
     iconLoop: {
       rotate: [0, 8, -8, 0],
       transition: { duration: 3.5, repeat: Infinity, ease: 'easeInOut' },
@@ -75,7 +75,7 @@ const services: Service[] = [
     examples: ['Citaciones SII', 'Prescripción tributaria', 'Liquidaciones mal calculadas'],
     cta: 'Ver defensa tributaria',
     href: '/derecho-tributario',
-    stat: 'Rebajas hasta 92%',
+    stat: 'Rebajas hasta 100%',
     iconLoop: {
       scale: [1, 1.06, 1],
       transition: { duration: 2.8, repeat: Infinity, ease: 'easeInOut' },
@@ -89,7 +89,7 @@ const services: Service[] = [
     examples: ['Juicios ejecutivos', 'Herencias y posesión efectiva', 'Juicios de arriendo'],
     cta: 'Ver soluciones civiles',
     href: '/derecho-civil',
-    stat: 'Honorarios fijos',
+    stat: 'Celeridad y eficacia',
     iconLoop: {
       rotate: [0, -4, 0],
       y: [0, -1, 0],
@@ -104,7 +104,7 @@ const services: Service[] = [
     examples: ['Pensión de alimentos', 'Divorcio', 'Cuidado personal', 'VIF'],
     cta: 'Ver apoyo familiar',
     href: '/derecho-familiar',
-    stat: 'Audiencias <30 días',
+    stat: 'Cercanía y confianza',
     iconLoop: {
       scale: [1, 1.04, 1, 1.04, 1],
       transition: { duration: 3, repeat: Infinity, ease: 'easeInOut' },
@@ -340,7 +340,7 @@ export function ServicesGrid() {
               ¿Tu caso es otro?
             </h3>
             <p className="text-sm text-slate-300 leading-relaxed mb-5 relative z-10">
-              Evaluamos cualquier consulta legal con honorarios cerrados desde el inicio. Si no es nuestra área, te derivamos a un colega de confianza.
+              Evaluamos cualquier consulta legal. Si no es nuestra área, te derivamos a un colega especializado de confianza.
             </p>
             <ul className="space-y-1.5 mb-6 flex-1 relative z-10">
               {[

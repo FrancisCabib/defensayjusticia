@@ -33,7 +33,7 @@ export const delitosDeLaLeyDeTransito: PenalSubpageConfig = {
   meta: {
     title: 'Delitos Ley de Tránsito en Copiapó | Defensa y Justicia',
     description:
-      'Defensa penal en delitos de la Ley de Tránsito en Copiapó: cuasidelitos, atropello con fuga, Ley Emilia y negativa al alcotest. Atención 24/7 por WhatsApp.',
+      'Defensa penal en delitos de la Ley de Tránsito en Copiapó: cuasidelitos, atropello con fuga, Ley Emilia y negativa al alcotest. Atención por WhatsApp también para detenciones.',
   },
 
   hero: {
@@ -42,7 +42,7 @@ export const delitosDeLaLeyDeTransito: PenalSubpageConfig = {
     titleAccent: 'delitos de la Ley de Tránsito',
     titleEnd: 'en Copiapó',
     subhead:
-      'Un accidente con lesionados o fallecidos, un atropello con fuga o la negativa al alcotest pueden convertir un hecho de tránsito en una causa penal con pena de cárcel. La defensa técnica desde el día 1 —con pericias mecánicas propias— cambia el resultado.\n\nAtendemos detenciones 24/7. Si causaste un accidente o te citaron, no declares sin abogado: la primera versión define la imputación.',
+      'Un accidente con lesionados o fallecidos, un atropello con fuga o la negativa al alcotest pueden convertir un hecho de tránsito en una causa penal con pena de cárcel. La defensa técnica desde el día 1 —con pericias mecánicas propias— cambia el resultado.\n\nAtendemos detenciones por WhatsApp. Si causaste un accidente o te citaron, no declares sin abogado: la primera versión define la imputación.',
     trustChips: [
       'Juzgado de Garantía Copiapó',
       'Pericias mecánicas propias',
@@ -336,11 +336,11 @@ export const delitosDeLaLeyDeTransito: PenalSubpageConfig = {
   ctaFinal: {
     h2: 'Hablemos hoy · sin compromiso',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad.',
     waMessage:
       'Hola, necesito defensa por un delito de la Ley de Tránsito en Copiapó.',
     confidentialityDisclaimer:
-      'Tu situación queda bajo secreto profesional. Puedes contactarnos sin dar tu nombre completo si prefieres.',
+      'Tu situación queda bajo secreto profesional.',
     relatedServices: [
       {
         href: '/derecho-penal/manejo-en-estado-de-ebriedad',

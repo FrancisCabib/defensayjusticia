@@ -29,15 +29,15 @@ export const penalArea: AreaConfig = {
   identityIcon: Scale,
 
   meta: {
-    title: 'Abogado Penalista en Copiapó 24/7 | Defensa y Justicia',
+    title: 'Abogado Penalista en Copiapó | Defensa y Justicia',
     description:
-      'Defensa penal urgente en Copiapó: control de detención, ebriedad, Ley 20.000, querellas y delitos contra la propiedad. Atención 24/7 por WhatsApp.',
+      'Defensa penal urgente en Copiapó: control de detención, ebriedad, Ley 20.000, querellas y delitos contra la propiedad. Atención por WhatsApp también para detenciones.',
   },
 
   // ─────────────────────────── V2 — Variants (PENAL: urgency + confidencialidad)
 
   variants: {
-    urgency24x7: true,
+    urgency24x7: false,
     confidentialityFirst: true,
     deadlineCountdown: null,
     consequenceWeight: 'med',
@@ -50,16 +50,11 @@ export const penalArea: AreaConfig = {
     titleAccent: 'que llega al control',
     titleEnd: 'de detención',
     valueProp:
-      '¿Detuvieron a un familiar, eres imputado o fuiste víctima de un delito? Nos hacemos cargo desde la audiencia de control de detención ante el Juzgado de Garantía de Copiapó. Apoyo investigativo de un ex detective de la PDI con más de 20 años.',
-    statChip: '94% defensas favorables',
-    contactHint: 'Turno por WhatsApp también en horarios no hábiles',
+      '¿Detuvieron a un familiar, eres imputado o fuiste víctima de un delito? Nos hacemos cargo desde que existe una investigación en tu contra o desde la audiencia de control de detención ante el Juzgado de Garantía. Apoyo investigativo de un ex detective de la PDI con más de 20 años.',
+    statChip: 'Apoyo investigativo ex-PDI',
+    contactHint: 'Turno por WhatsApp para detenciones',
     waMessage:
       'URGENTE. Necesito un abogado penalista en Copiapó. La situación es:',
-    trustChips: [
-      '94% defensas favorables',
-      'Atención 24/7 detenciones',
-      'Juzgado de Garantía Copiapó',
-    ],
   },
 
   subservices: {
@@ -68,7 +63,7 @@ export const penalArea: AreaConfig = {
     titleAccent: 'litigamos',
     titleEnd: 'habitualmente',
     intro:
-      'Cada delito tiene su procedimiento, sus plazos y sus penas asociadas. Estos son los más frecuentes en el Juzgado de Garantía de Copiapó.',
+      'Cada delito tiene su procedimiento, sus plazos y sus penas asociadas. Estos son los más frecuentes en el Juzgado de Garantía.',
     items: [
       {
         slug: 'delitos-contra-la-propiedad',
@@ -207,7 +202,7 @@ export const penalArea: AreaConfig = {
         when: 'Hoy · cualquier hora',
         title: 'Llamada urgente o WhatsApp',
         description:
-          'Contestamos 24/7 para detenciones. Te decimos qué hacer en los próximos minutos y coordinamos audiencia.',
+          'Contestamos también para detenciones. Te decimos qué hacer en los próximos minutos y coordinamos audiencia.',
         icon: MessageCircle,
       },
       {
@@ -260,9 +255,9 @@ export const penalArea: AreaConfig = {
     reasons: [
       {
         icon: Siren,
-        title: 'Atención 24/7',
+        title: 'Disponibilidad para detenciones',
         body:
-          'Las detenciones no avisan. Tenemos turno por WhatsApp en horarios no hábiles para acudir al control de detención dentro de las 24 horas.',
+          'Las detenciones no avisan. Tenemos turno por WhatsApp para acudir al control de detención dentro de las 24 horas.',
       },
       {
         icon: Shield,
@@ -278,9 +273,8 @@ export const penalArea: AreaConfig = {
       },
     ],
     metrics: [
-      { num: '94%', label: 'Resultados favorables' },
-      { num: '24/7', label: 'Disponibilidad detenciones' },
       { num: '20+', label: 'Años de experiencia PDI' },
+      { num: '5', label: 'Áreas de práctica' },
       { num: '0', label: 'Casos derivados a terceros' },
     ],
   },
@@ -388,7 +382,7 @@ export const penalArea: AreaConfig = {
     items: [
       {
         q: 'Detuvieron a un familiar, ¿qué hago en las primeras horas?',
-        a: 'Lo primero: no firmes ninguna declaración sin abogado presente. Llámanos por WhatsApp (atendemos 24/7) y vamos al control de detención que se hace dentro de las 24 horas siguientes en el Juzgado de Garantía. Ahí se define si queda detenido o con medida cautelar.',
+        a: 'Lo primero: no firmes ninguna declaración sin abogado presente. Llámanos por WhatsApp (atendemos también detenciones urgentes) y vamos al control de detención que se hace dentro de las 24 horas siguientes en el Juzgado de Garantía. Ahí se define si queda detenido o con medida cautelar.',
         category: 'proceso',
       },
       {
@@ -403,7 +397,7 @@ export const penalArea: AreaConfig = {
       },
       {
         q: '¿Cuánto cobran por una defensa penal?',
-        a: 'Pactamos honorario fijo por etapa: investigación, preparación de juicio y juicio oral. Te entregamos el detalle por escrito antes de empezar. No cobramos por audiencia ni por hora.',
+        a: 'Pactamos un honorario claro por etapa: investigación, preparación de juicio y juicio oral. Te entregamos el detalle por escrito antes de empezar. No cobramos por audiencia ni por hora.',
         category: 'precio',
       },
       {
@@ -418,12 +412,12 @@ export const penalArea: AreaConfig = {
       },
       {
         q: '¿Atienden de noche y fines de semana?',
-        a: 'Sí. Hay turno permanente por WhatsApp para detenciones. Si tu caso no es urgente, agendamos al día hábil siguiente.',
+        a: 'Sí. Hay turno permanente por WhatsApp para detenciones. Si tu caso no es urgente, agendamos al día siguiente.',
         category: 'proceso',
       },
       {
         q: '¿Mi conversación queda 100% reservada?',
-        a: 'Sí. Todo lo conversado queda amparado por secreto profesional. Puedes consultar inicialmente por WhatsApp sin entregar nombre completo si prefieres.',
+        a: 'Sí. Todo lo conversado queda amparado por secreto profesional.',
         category: 'otros',
       },
     ],
@@ -484,9 +478,9 @@ export const penalArea: AreaConfig = {
       },
       {
         type: 'external-tool',
-        title: 'Reservas reservadas vía WhatsApp',
+        title: 'Reserva de hora vía WhatsApp',
         description:
-          'Atención 24/7 en horarios no hábiles para detenciones urgentes.',
+          'Atención por WhatsApp para detenciones urgentes.',
         href: 'https://wa.me/56955391302',
       },
     ],
@@ -500,13 +494,13 @@ export const penalArea: AreaConfig = {
     titleAccent: 'penal urgente',
     titleEnd: 'en Copiapó',
     intro:
-      'Atención 24/7 por WhatsApp para detenciones. Para consultas no urgentes, agendamos dentro de 48 horas hábiles. 100% confidencial.',
+      'Atención por WhatsApp para detenciones. Para consultas no urgentes, agendamos a la brevedad. 100% confidencial.',
     waMessage:
       'Hola, necesito agendar una consulta urgente con un abogado penalista en Copiapó.',
     guarantees: [
       'Consulta inicial sin compromiso',
-      'Atención 24/7 para detenciones',
-      'Honorarios fijos por etapa',
+      'Atención por WhatsApp para detenciones',
+      'Honorarios claros por etapa',
       'Reserva total bajo secreto profesional',
     ],
   },

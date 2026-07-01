@@ -110,7 +110,7 @@ export function CTAForm() {
             </Reveal>
             <Reveal delay={0.18}>
               <p className="mt-6 text-lg text-slate-300 leading-relaxed max-w-xl">
-                Cuéntanos tu situación y un abogado del área te responde a la brevedad con los próximos pasos y los honorarios de la consulta. Atendemos presencialmente en Copiapó y por videollamada en toda la Región de Atacama.
+                Cuéntanos tu situación y un abogado del área te responde a la brevedad con los próximos pasos y los honorarios de la consulta. Atendemos presencialmente en Copiapó y por videollamada a cualquier parte del mundo.
               </p>
             </Reveal>
 
@@ -167,7 +167,7 @@ export function CTAForm() {
             >
               {[
                 'Honorarios definidos antes de empezar',
-                'Respuesta en menos de 24 horas hábiles',
+                'Respuesta en menos de 24 horas',
                 'Mandato con plazos y montos por escrito',
                 'Confidencialidad absoluta',
               ].map((item, i) => (
@@ -216,8 +216,7 @@ export function CTAForm() {
                 {
                   Icon: Clock,
                   label: 'Atención',
-                  primary: 'Lun – Vie · 09:00 a 18:30',
-                  secondary: 'Sáb con cita previa',
+                  primary: 'Lun – Vie · 09:00–14:00 y 15:00–17:30',
                   href: undefined,
                 },
                 {
@@ -282,7 +281,7 @@ export function CTAForm() {
               <BorderDraw radius={16} color="var(--color-gold-500)" delay={0.5} duration={1.5} opacity={0.5} />
               <h3 className="text-2xl font-semibold mb-1">Cuéntanos tu caso</h3>
               <p className="text-sm text-slate-500 mb-7">
-                Un abogado del área te responde en menos de 24 h hábiles.
+                Un abogado del área te responde en menos de 24 h.
               </p>
 
               <form className="space-y-4">

@@ -34,21 +34,21 @@ const steps: Step[] = [
     when: 'Hoy',
     title: 'Agendas tu consulta',
     description:
-      'Por WhatsApp, formulario o teléfono. Te respondemos en menos de 24 horas hábiles con un horario disponible.',
+      'Por WhatsApp, formulario o teléfono. Te respondemos en menos de 24 horas.',
     Icon: MessageCircle,
   },
   {
     when: 'Día 1',
-    title: 'Conversamos tu caso, 60 minutos sin reloj',
+    title: 'Conversamos tu caso, entre 20 y 30 minutos',
     description:
       'Te escuchamos. Revisamos documentos y contexto. Identificamos qué plazos legales son críticos antes de tomar cualquier decisión.',
     Icon: CalendarCheck,
   },
   {
     when: 'Día 7',
-    title: 'Recibes la estrategia y los honorarios por escrito',
+    title: 'Te explicamos la estrategia y los honorarios claros',
     description:
-      'Un documento con: qué haremos, en cuánto tiempo, cuánto cuesta y qué resultado realista esperar. Decides tú, sin presión.',
+      'Te explicamos con claridad qué haremos, en cuánto tiempo, cuánto cuesta y qué resultado realista esperar. Decides tú, sin presión.',
     Icon: FileText,
   },
   {
@@ -62,7 +62,7 @@ const steps: Step[] = [
     when: 'Durante todo el caso',
     title: 'Te informamos antes y después de cada audiencia',
     description:
-      'Sabes cuándo, dónde, qué se va a discutir y cómo te afecta. Si algo cambia, te avisamos al tiro — no te enteras por terceros.',
+      'Sabes cuándo, dónde, qué se va a discutir y cómo te afecta. Si algo cambia, te avisamos de inmediato — no te enteras por terceros.',
     Icon: Bell,
   },
   {
@@ -210,15 +210,6 @@ function StepItem({ step, index, state, reduced }: StepItemProps) {
             transition={{ duration: 0.45 }}
             className="h-px flex-none"
           />
-          <motion.span
-            animate={{
-              color: isFuture ? 'var(--color-slate-400)' : 'var(--color-slate-700)',
-            }}
-            transition={{ duration: 0.45 }}
-            className="text-[0.65rem] md:text-xs font-semibold uppercase tracking-wider"
-          >
-            {step.when}
-          </motion.span>
         </div>
         <motion.h3
           animate={{
