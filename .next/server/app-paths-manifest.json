@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/api/revalidate/route": "app/api/revalidate/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/page": "app/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/derecho-civil/page": "app/derecho-civil/page.js",
+  "/derecho-familiar/page": "app/derecho-familiar/page.js",
+  "/derecho-laboral/page": "app/derecho-laboral/page.js",
+  "/derecho-familiar/[slug]/page": "app/derecho-familiar/[slug]/page.js",
+  "/derecho-penal/page": "app/derecho-penal/page.js",
+  "/derecho-penal/[slug]/page": "app/derecho-penal/[slug]/page.js",
+  "/derecho-tributario/page": "app/derecho-tributario/page.js",
+  "/derecho-tributario/[slug]/page": "app/derecho-tributario/[slug]/page.js",
+  "/derecho-laboral/[slug]/page": "app/derecho-laboral/[slug]/page.js",
+  "/derecho-civil/[slug]/page": "app/derecho-civil/[slug]/page.js"
+}

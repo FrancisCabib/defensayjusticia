@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/api/revalidate/route": "/api/revalidate",
+  "/favicon.ico/route": "/favicon.ico",
+  "/blog/[slug]/page": "/blog/[slug]",
+  "/page": "/",
+  "/blog/page": "/blog",
+  "/derecho-civil/page": "/derecho-civil",
+  "/derecho-familiar/page": "/derecho-familiar",
+  "/derecho-laboral/page": "/derecho-laboral",
+  "/derecho-familiar/[slug]/page": "/derecho-familiar/[slug]",
+  "/derecho-penal/page": "/derecho-penal",
+  "/derecho-penal/[slug]/page": "/derecho-penal/[slug]",
+  "/derecho-tributario/page": "/derecho-tributario",
+  "/derecho-tributario/[slug]/page": "/derecho-tributario/[slug]",
+  "/derecho-laboral/[slug]/page": "/derecho-laboral/[slug]",
+  "/derecho-civil/[slug]/page": "/derecho-civil/[slug]"
+}

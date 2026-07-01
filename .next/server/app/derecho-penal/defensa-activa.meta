@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/derecho-penal/layout,_N_T_/derecho-penal/[slug]/layout,_N_T_/derecho-penal/[slug]/page,_N_T_/derecho-penal/defensa-activa"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/derecho-penal/$d$slug/__PAGE__",
+    "/derecho-penal/$d$slug",
+    "/derecho-penal",
+    "/_index",
+    "/_head"
+  ]
+}

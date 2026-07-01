@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/derecho-civil/layout,_N_T_/derecho-civil/[slug]/layout,_N_T_/derecho-civil/[slug]/page,_N_T_/derecho-civil/juicios-de-arriendo"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/derecho-civil/$d$slug/__PAGE__",
+    "/derecho-civil/$d$slug",
+    "/derecho-civil",
+    "/_index",
+    "/_head"
+  ]
+}
